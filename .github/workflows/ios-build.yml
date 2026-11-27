@@ -49,7 +49,7 @@ jobs:
         run: |
           set -euo pipefail
           APP_PATH="$RUNNER_TEMP/LANControlKZ-DerivedData/Build/Products/Release-iphoneos/NetControlKZ.app"
-          ./scripts/package_ipa.sh "$APP_PATH" LANControlKZ-unsigned.ipa
+          bash ./scripts/package_ipa.sh "$APP_PATH" LANControlKZ-unsigned.ipa
           unzip -t LANControlKZ-unsigned.ipa
 
       - name: Upload IPA artifact
